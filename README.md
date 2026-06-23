@@ -39,6 +39,10 @@
 - [awesome-seedance-2.5-api-prompts](https://github.com/Anil-matcha/awesome-seedance-2.5-api-prompts) — Curated Seedance 2.5 API guide, prompts, camera controls, and video generation examples
 - [AI-Voice-Agent](https://github.com/Anil-matcha/AI-Voice-Agent) — Self-hosted AI voice agent for real-time voice conversations, sales calls, and customer support
 
+> **Open-source Speech AI — industrial-grade speech recognition with 50+ languages** -> https://github.com/modelscope/FunASR
+
+> **Open-source Multi-task Speech Model — ASR + emotion + audio events in one model** -> https://github.com/FunAudioLLM/SenseVoice
+
 ## 🌐 Try it Online — No Install Required
 
 **Hosted version:** [https://muapi.ai/open-generative-ai?utm_source=github&utm_medium=readme&utm_campaign=open-generative-ai](https://muapi.ai/open-generative-ai?utm_source=github&utm_medium=readme&utm_campaign=open-generative-ai)
